@@ -4,6 +4,14 @@ A simple Music & SFX deck for events. Play background music and SFX, connect Spo
 
 ![The Aulsie Deck window: music on the left, sound buttons on the right](docs/images/deck.png)
 
+## Spotify tab
+
+Switch from **Deck Music** to **Spotify** to control the Spotify app on your PC: play, pause, skip, set its volume, follow the lyrics, and let Talk Mode lower it too. Connect your Spotify account to also see what's next and the queue.
+
+![The Spotify tab: the song that's playing, next up, the queue and lyrics, with the sound buttons beside it](docs/images/spotify.png)
+
+*Sample songs and lyrics.*
+
 ## Mini player
 
 Minimize the deck and it stays on screen: what's playing, which effects are sounding, and your sound buttons. Click a button to play it.
